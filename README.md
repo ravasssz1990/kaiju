@@ -43,6 +43,7 @@ Later versions install over the old one, and all progress stays.
 
 - It works without internet. No ads, no purchases, no account, and it collects nothing.
 - For Android 7 or newer, held sideways. On a slow device choose **Low** in the settings.
+- Minimize it whenever you like. If the phone closes the game in the background, it goes on in the same level, paused. If your phone still closes it often, set the battery use of Kaiju Overlord to **Unrestricted** in the phone's app settings.
 - **Reset game progress** in the settings starts from the very beginning. Hold the button until the ring closes. The old game can be brought back there.
 - Nobody is hurt in it: only buildings, vehicles and machines break.
 
