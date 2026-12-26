@@ -15,10 +15,13 @@ Later versions install over the old one, and all progress stays.
 ## What is in it
 
 - Sixteen levels in three parts each: harbour, old town, dam, airport, volcano, rocket base and more
-- Bosses: walking giants, a flying fortress, a sea serpent, and another monster as strong as you
+- Ten bosses, each in one level only. Dodge their attacks and strike while they stand open: a walking fortress, a gunship, giants of iron, ice and lava, a sea serpent, an armoured beast, a winged hunter, a rival, and the Ancient behind the city
+- The monster levels up, and you choose what it learns: thicker hide, sharper claws, a dash, longer fire, an earthquake, a storm of lightning
 - Stomp, claw, roar, throw, and breathe fire. Buildings really come down
 - An intro, scenes and an ending
-- No reading needed, and nobody can lose
+- No reading needed. Whoever is beaten gets up again on the spot and keeps everything. For small children there is a switch in the settings: **Cannot be beaten**
+
+![Four of the bosses](pictures/bosses.jpg)
 
 ![The map](pictures/map.jpg)
 
