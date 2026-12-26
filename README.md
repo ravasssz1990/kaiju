@@ -12,6 +12,18 @@ You are the monster. The city is in your way.
 
 Later versions install over the old one, and all progress stays.
 
+## How to play
+
+![In the street](pictures/play.jpg)
+
+- **Left thumb:** walk. It works wherever you put it down.
+- **Right side:** tap anywhere to strike, or hold to go on striking.
+- **Flick on the right side,** once it is learned: sideways to charge, up to leap and crush, down for lightning.
+- **Small buttons at the bottom:** fire, roar and everything else it has learned. Hold the flame to breathe fire. The hand appears when there is something to grab and throw.
+- **A new level** stops the game and offers three powers. Touch one.
+
+![A new level](pictures/level-up.jpg)
+
 ## What is in it
 
 - Sixteen levels in three parts each: harbour, old town, dam, airport, volcano, rocket base and more
@@ -31,6 +43,7 @@ Later versions install over the old one, and all progress stays.
 
 - It works without internet. No ads, no purchases, no account, and it collects nothing.
 - For Android 7 or newer, held sideways. On a slow device choose **Low** in the settings.
+- **Reset game progress** in the settings starts from the very beginning. Hold the button until the ring closes. The old game can be brought back there.
 - Nobody is hurt in it: only buildings, vehicles and machines break.
 
 Made by Ravasz with Opus 5.6.
