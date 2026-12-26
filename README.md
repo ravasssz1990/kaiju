@@ -4,7 +4,7 @@ You are the monster. The city is in your way.
 
 ![Kaiju Overlord](pictures/title.jpg)
 
-## [Download for Android](https://github.com/ravasssz1990/kaiju/raw/main/KaijuOverlord.apk)
+## [Download for Android](../../raw/main/KaijuOverlord.apk)
 
 1. Open this page on your Android phone or tablet and tap **Download for Android**.
 2. Open the downloaded file. Android may ask whether your browser is allowed to install apps: allow it, then go back and tap **Install**.
